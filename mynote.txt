@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clipboard Landing Page</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: sans-serif;
+        color: #4c545d;
+        line-height: 1.6;
+        text-align: center;
+      }
+
+      .wrapper {
+        max-width: 1440px;
+        margin: auto;
+      }
+
+      header {
+        height: 100vh;
+        background-image: url("images/bg-header-desktop.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+
+      .logo {
+        max-width: 80px;
+        width: 100%;
+        margin: 0 auto 25px;
+      }
+
+      header h1 {
+        font-size: 30px;
+        margin: 0 auto 10px;
+      }
+
+      header p {
+        font-size: 14px;
+        color: #9fabb2;
+        margin: 0 auto 25px;
+        max-width: 450px;
+      }
+
+      .btn-group {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        padding: 0.75rem 2rem;
+        border-radius: 9999px;
+        color: white;
+        font-weight: bold;
+        transition: all 0.5s ease;
+      }
+
+      .btn:hover {
+        cursor: pointer;
+        opacity: 0.7;
+      }
+
+      .green {
+        background-color: rgb(38, 186, 164);
+        border-color: rgb(38, 186, 164);
+      }
+
+      .blue {
+        background-color: rgb(97, 115, 255);
+        border-color: rgb(97, 115, 255);
+      }
+
+      /* New styles for the snippet section */
+      .snippets-section {
+        padding: 80px 20px;
+        text-align: center;
+      }
+
+      .section-title {
+        font-size: 28px;
+        margin-bottom: 20px;
+      }
+
+      .section-description {
+        font-size: 16px;
+        color: #9fabb2;
+        max-width: 600px;
+        margin: 0 auto 60px;
+      }
+
+      .snippets-content {
+        display: flex;
+        align-items: center;
+        gap: 80px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .snippets-image {
+        width: 50%;
+        margin-left: -50px;
+      }
+
+      .snippets-image img {
+        width: 100%;
+        height: auto;
+      }
+
+      .snippets-features {
+        width: 48%;
+        padding-right: 50px;
+        text-align: left;
+      }
+
+      .feature {
+        margin-bottom: 40px;
+      }
+
+      .feature-title {
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+
+      .feature-description {
+        font-size: 16px;
+        color: #9fabb2;
+        line-height: 1.7;
+      }
+
+      /* Responsive styles */
+      @media (max-width: 768px) {
+        .snippets-section {
+          padding: 60px 20px;
+        }
+
+        .section-title {
+          font-size: 24px;
+        }
+
+        .section-description {
+          font-size: 14px;
+          margin-bottom: 40px;
+        }
+
+        .snippets-content {
+          flex-direction: column;
+          gap: 40px;
+        }
+
+        .snippets-image {
+          width: 100%;
+          margin-left: 0;
+        }
+
+        .snippets-features {
+          width: 100%;
+          padding: 0 20px;
+          text-align: center;
+        }
+
+        .feature {
+          margin-bottom: 30px;
+        }
+
+        .feature-title {
+          font-size: 18px;
+        }
+
+        .feature-description {
+          font-size: 14px;
+          max-width: 350px;
+          margin: 0 auto;
+        }
+      }
+
+      @media (max-width: 375px) {
+        .snippets-section {
+          padding: 40px 20px;
+        }
+
+        .section-title {
+          font-size: 22px;
+        }
+
+        .section-description {
+          font-size: 13px;
+          margin-bottom: 30px;
+        }
+
+        .feature {
+          margin-bottom: 25px;
+        }
+
+        .feature-title {
+          font-size: 16px;
+        }
+
+        .feature-description {
+          font-size: 13px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <img src="images/logo.svg" alt="logo" class="logo" />
+        <h1>A history of everything you copy</h1>
+        <p>
+          Clipboard allows you to track and organize everything you copy.
+          Instantly access your clipboard on all your devices.
+        </p>
+        <div class="btn-group">
+          <button class="btn green">Download for iOS</button>
+          <button class="btn blue">Download for Mac</button>
+        </div>
+      </header>
+
+      <!-- New snippet section -->
+      <section class="snippets-section">
+        <h2 class="section-title">Keep track of your snippets</h2>
+        <p class="section-description">
+          Clipboard instantly stores any item you copy in the cloud, meaning you
+          can access your snippets immediately on all your devices. Our Mac and
+          iOS apps will help you organize everything.
+        </p>
+
+        <div class="snippets-content">
+          <div class="snippets-image">
+            <img
+              src="images/image-computer.png"
+              alt="Computer showing Clipboard app"
+            />
+          </div>
+          <div class="snippets-features">
+            <div class="feature">
+              <h3 class="feature-title">Quick Search</h3>
+              <p class="feature-description">
+                Easily search your snippets by content, category, web address,
+                application, and more.
+              </p>
+            </div>
+            <div class="feature">
+              <h3 class="feature-title">iCloud Sync</h3>
+              <p class="feature-description">
+                Instantly saves and syncs snippets across all your devices.
+              </p>
+            </div>
+            <div class="feature">
+              <h3 class="feature-title">Complete History</h3>
+              <p class="feature-description">
+                Retrieve any snippets from the first moment you started using
+                the app.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
